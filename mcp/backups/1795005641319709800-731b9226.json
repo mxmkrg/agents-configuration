@@ -1,0 +1,15 @@
+{
+  "id": "1795005641319709800-731b9226",
+  "owner": "C:\\Users\\maxim\\AppData\\Roaming\\skillshare\\config.yaml",
+  "target": "antigravity",
+  "path": "C:\\Users\\maxim\\.gemini\\config\\mcp_config.json",
+  "before": {
+    "Context7": null
+  },
+  "after": {
+    "Context7": {
+      "serverUrl": "https://mcp.context7.com/mcp/oauth"
+    }
+  },
+  "ownership": {}
+}

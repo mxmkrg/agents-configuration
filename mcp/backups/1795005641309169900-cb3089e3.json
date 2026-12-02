@@ -1,0 +1,16 @@
+{
+  "id": "1795005641309169900-cb3089e3",
+  "owner": "C:\\Users\\maxim\\AppData\\Roaming\\skillshare\\config.yaml",
+  "target": "opencode",
+  "path": "C:\\Users\\maxim\\.config\\opencode\\opencode.jsonc",
+  "before": {
+    "Context7": null
+  },
+  "after": {
+    "Context7": {
+      "type": "remote",
+      "url": "https://mcp.context7.com/mcp/oauth"
+    }
+  },
+  "ownership": {}
+}

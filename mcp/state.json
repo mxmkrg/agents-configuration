@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "entries": {
+    "82634d3384d07535ba77dacb3edcbfb9365ac9391fe3077083fc59ecf4371b9a": {
+      "owner": "C:\\Users\\maxim\\AppData\\Roaming\\skillshare\\config.yaml",
+      "target": "antigravity",
+      "path": "C:\\Users\\maxim\\.gemini\\config\\mcp_config.json",
+      "name": "Context7",
+      "hash": "63f1b87fe2e0e443c2594ae1acc928a284b09fe008510d2aaa51ac6114adf615",
+      "root": ""
+    },
+    "a257d5462e3ea36e47719b37a173e0ed233df2badd69fad158862be236cc01fc": {
+      "owner": "C:\\Users\\maxim\\AppData\\Roaming\\skillshare\\config.yaml",
+      "target": "vscode",
+      "path": "C:\\Users\\maxim\\AppData\\Roaming\\Code\\User\\mcp.json",
+      "name": "Context7",
+      "hash": "d857127a4222a60a4b74f77e8e3d603cc776b181bd7453bd893c1bb0efd46a77",
+      "root": ""
+    },
+    "cc9cf359e9e6c3062c711621adeb4abf0d1530367d532b6846db7644bb1e0de1": {
+      "owner": "C:\\Users\\maxim\\AppData\\Roaming\\skillshare\\config.yaml",
+      "target": "codex",
+      "path": "C:\\Users\\maxim\\.codex\\config.toml",
+      "name": "Context7",
+      "hash": "d857127a4222a60a4b74f77e8e3d603cc776b181bd7453bd893c1bb0efd46a77",
+      "root": ""
+    },
+    "e6967797feb12021f13c0c0d8ecab5275d5604ca50e1a7521519b61a44a6e059": {
+      "owner": "C:\\Users\\maxim\\AppData\\Roaming\\skillshare\\config.yaml",
+      "target": "opencode",
+      "path": "C:\\Users\\maxim\\.config\\opencode\\opencode.jsonc",
+      "name": "Context7",
+      "hash": "3ee0ec93158fdafd66e51b8bed491e746f0f041369843a14102f6ee222db6f27",
+      "root": ""
+    }
+  }
+}

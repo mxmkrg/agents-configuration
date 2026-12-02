@@ -1,0 +1,15 @@
+{
+  "id": "1795005641295752600-527c14a8",
+  "owner": "C:\\Users\\maxim\\AppData\\Roaming\\skillshare\\config.yaml",
+  "target": "codex",
+  "path": "C:\\Users\\maxim\\.codex\\config.toml",
+  "before": {
+    "Context7": null
+  },
+  "after": {
+    "Context7": {
+      "url": "https://mcp.context7.com/mcp/oauth"
+    }
+  },
+  "ownership": {}
+}

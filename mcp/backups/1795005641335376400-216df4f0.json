@@ -1,0 +1,16 @@
+{
+  "id": "1795005641335376400-216df4f0",
+  "owner": "C:\\Users\\maxim\\AppData\\Roaming\\skillshare\\config.yaml",
+  "target": "vscode",
+  "path": "C:\\Users\\maxim\\AppData\\Roaming\\Code\\User\\mcp.json",
+  "before": {
+    "Context7": null
+  },
+  "after": {
+    "Context7": {
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp/oauth"
+    }
+  },
+  "ownership": {}
+}
